@@ -6,3 +6,4 @@ List of upcoming features to add to corremi
 - Maven integration
 - Automatic generation of corremi versions
 - Automatic generation of releases
+- Création d'un menu aide
